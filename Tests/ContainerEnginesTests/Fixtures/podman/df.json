@@ -1,0 +1,38 @@
+{
+    "ImagesSize": 1600000000,
+    "Images": [
+        {
+            "Repository": "localhost/app",
+            "Tag": "dev",
+            "ImageID": "2222222222222222222222222222222222222222222222222222222222222222",
+            "Created": "2023-11-14T22:13:20Z",
+            "Size": 900000000,
+            "SharedSize": 100000000,
+            "UniqueSize": 800000000,
+            "Containers": 0,
+            "ID": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+            "VirtualSize": "900MB"
+        }
+    ],
+    "Containers": [],
+    "Volumes": [
+        {
+            "VolumeName": "pgdata",
+            "Links": 1,
+            "Size": 52428800,
+            "ReclaimableSize": 0
+        },
+        {
+            "VolumeName": "old-pgdata",
+            "Links": 1,
+            "Size": 48000000,
+            "ReclaimableSize": 0
+        },
+        {
+            "VolumeName": "orphan",
+            "Links": 0,
+            "Size": 7340032,
+            "ReclaimableSize": 7340032
+        }
+    ]
+}

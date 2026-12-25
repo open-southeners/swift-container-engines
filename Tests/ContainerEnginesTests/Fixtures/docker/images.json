@@ -1,0 +1,81 @@
+[
+    {
+        "Id": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "RepoTags": [
+            "postgres:17"
+        ],
+        "RepoDigests": [
+            "postgres@sha256:9191919191919191919191919191919191919191919191919191919191919191"
+        ],
+        "Created": "2023-11-14T22:13:20Z",
+        "Size": 450000000,
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Config": {},
+        "RootFS": {
+            "Type": "layers",
+            "Layers": []
+        },
+        "Metadata": {
+            "LastTagTime": "2026-10-01T10:00:00Z"
+        }
+    },
+    {
+        "Id": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+        "RepoTags": [
+            "node:22",
+            "node:lts"
+        ],
+        "RepoDigests": [
+            "node@sha256:9292929292929292929292929292929292929292929292929292929292929292"
+        ],
+        "Created": "2023-11-14T22:13:20Z",
+        "Size": 1100000000,
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Config": {},
+        "RootFS": {
+            "Type": "layers",
+            "Layers": []
+        },
+        "Metadata": {
+            "LastTagTime": "2026-08-01T10:00:00.123456789Z"
+        }
+    },
+    {
+        "Id": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+        "RepoTags": [],
+        "RepoDigests": [],
+        "Created": "2023-11-14T22:13:20Z",
+        "Size": 250000000,
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Config": {},
+        "RootFS": {
+            "Type": "layers",
+            "Layers": []
+        },
+        "Metadata": {
+            "LastTagTime": "0001-01-01T00:00:00Z"
+        }
+    },
+    {
+        "Id": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+        "RepoTags": [],
+        "RepoDigests": [
+            "mongo@sha256:9494949494949494949494949494949494949494949494949494949494949494"
+        ],
+        "Created": "2023-11-14T22:13:20Z",
+        "Size": 700000000,
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Config": {},
+        "RootFS": {
+            "Type": "layers",
+            "Layers": []
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-20T10:00:00Z"
+        }
+    }
+]

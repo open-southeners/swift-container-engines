@@ -1,0 +1,190 @@
+{
+    "Images": [
+        {
+            "Containers": "1",
+            "CreatedAt": "2023-11-14 23:13:20 +0100 CET",
+            "CreatedSince": "3 years ago",
+            "Digest": "",
+            "ID": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+            "Repository": "postgres",
+            "SharedSize": "100MB",
+            "Size": "450MB",
+            "Tag": "17",
+            "UniqueSize": "350MB"
+        },
+        {
+            "Containers": "0",
+            "CreatedAt": "2023-11-14 23:13:20 +0100 CET",
+            "CreatedSince": "3 years ago",
+            "Digest": "",
+            "ID": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+            "Repository": "node",
+            "SharedSize": "100MB",
+            "Size": "1.1GB",
+            "Tag": "22",
+            "UniqueSize": "1GB"
+        },
+        {
+            "Containers": "0",
+            "CreatedAt": "2023-11-14 23:13:20 +0100 CET",
+            "CreatedSince": "3 years ago",
+            "Digest": "",
+            "ID": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+            "Repository": "<none>",
+            "SharedSize": "0B",
+            "Size": "250MB",
+            "Tag": "<none>",
+            "UniqueSize": "250MB"
+        },
+        {
+            "Containers": "0",
+            "CreatedAt": "2023-11-14 23:13:20 +0100 CET",
+            "CreatedSince": "3 years ago",
+            "Digest": "",
+            "ID": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+            "Repository": "<none>",
+            "SharedSize": "N/A",
+            "Size": "700MB",
+            "Tag": "<none>",
+            "UniqueSize": "N/A"
+        }
+    ],
+    "Containers": [
+        {
+            "Command": "\"x\"",
+            "CreatedAt": "2025-07-01 10:00:00 +0200 CEST",
+            "HealthStatus": "",
+            "ID": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+            "Image": "postgres:17",
+            "Labels": "",
+            "LocalVolumes": "1",
+            "Mounts": "pgdata",
+            "Names": "db",
+            "Networks": "",
+            "Platform": null,
+            "Ports": "",
+            "RunningFor": "18 months ago",
+            "Size": "63B",
+            "State": "running",
+            "Status": "x"
+        },
+        {
+            "Command": "\"x\"",
+            "CreatedAt": "2025-07-01 10:00:00 +0200 CEST",
+            "HealthStatus": "",
+            "ID": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+            "Image": "postgres:17",
+            "Labels": "",
+            "LocalVolumes": "1",
+            "Mounts": "old-pgdata,/tmp/x",
+            "Names": "old-db",
+            "Networks": "",
+            "Platform": null,
+            "Ports": "",
+            "RunningFor": "18 months ago",
+            "Size": "1.23MB",
+            "State": "exited",
+            "Status": "x"
+        },
+        {
+            "Command": "\"x\"",
+            "CreatedAt": "2025-07-01 10:00:00 +0200 CEST",
+            "HealthStatus": "",
+            "ID": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+            "Image": "postgres:17",
+            "Labels": "",
+            "LocalVolumes": "0",
+            "Mounts": "",
+            "Names": "never-started",
+            "Networks": "",
+            "Platform": null,
+            "Ports": "",
+            "RunningFor": "18 months ago",
+            "Size": "0B",
+            "State": "created",
+            "Status": "x"
+        }
+    ],
+    "Volumes": [
+        {
+            "Availability": "N/A",
+            "Driver": "local",
+            "Group": "N/A",
+            "Labels": "",
+            "Links": "1",
+            "Mountpoint": "/var/lib/docker/volumes/pgdata/_data",
+            "Name": "pgdata",
+            "Scope": "local",
+            "Size": "52.43MB",
+            "Status": "N/A"
+        },
+        {
+            "Availability": "N/A",
+            "Driver": "local",
+            "Group": "N/A",
+            "Labels": "",
+            "Links": "1",
+            "Mountpoint": "/var/lib/docker/volumes/old-pgdata/_data",
+            "Name": "old-pgdata",
+            "Scope": "local",
+            "Size": "48MB",
+            "Status": "N/A"
+        },
+        {
+            "Availability": "N/A",
+            "Driver": "local",
+            "Group": "N/A",
+            "Labels": "",
+            "Links": "0",
+            "Mountpoint": "/var/lib/docker/volumes/orphan/_data",
+            "Name": "orphan",
+            "Scope": "local",
+            "Size": "7.34MB",
+            "Status": "N/A"
+        }
+    ],
+    "BuildCache": [
+        {
+            "CacheType": "source.local",
+            "CreatedAt": "2026-12-01 08:00:00 +0000 UTC",
+            "CreatedSince": "3 weeks ago",
+            "Description": "x",
+            "ID": "k3cache*",
+            "InUse": "true",
+            "LastUsedAt": "",
+            "LastUsedSince": "",
+            "Parent": "",
+            "Shared": "false",
+            "Size": "5kB",
+            "UsageCount": "1"
+        },
+        {
+            "CacheType": "regular",
+            "CreatedAt": "2026-07-01 08:00:00.1 +0000 UTC",
+            "CreatedSince": "5 months ago",
+            "Description": "mount / from exec",
+            "ID": "k1cache",
+            "InUse": "false",
+            "LastUsedAt": "2026-08-01 08:00:00.123456789 +0000 UTC",
+            "LastUsedSince": "4 months ago",
+            "Parent": "",
+            "Shared": "false",
+            "Size": "300MB",
+            "UsageCount": "3"
+        },
+        {
+            "CacheType": "regular",
+            "CreatedAt": "2026-12-01 08:00:00 +0000 UTC",
+            "CreatedSince": "3 weeks ago",
+            "Description": "local source",
+            "ID": "k2cache",
+            "InUse": "false",
+            "LastUsedAt": "2026-12-20 08:00:00 +0000 UTC",
+            "LastUsedSince": "4 days ago",
+            "Parent": "",
+            "Shared": "true",
+            "Size": "100MB",
+            "UsageCount": "1"
+        }
+    ]
+}

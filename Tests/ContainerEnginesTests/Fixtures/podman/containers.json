@@ -1,0 +1,86 @@
+[
+    {
+        "Id": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+        "Created": "2026-07-01T08:00:00.123456789+02:00",
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "StartedAt": "2026-07-01T08:00:01+02:00",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "1111111111111111111111111111111111111111111111111111111111111111",
+        "ImageName": "docker.io/library/postgres:17",
+        "Name": "db",
+        "IsInfra": false,
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "pgdata",
+                "Source": "/x/pgdata",
+                "Destination": "/data",
+                "Driver": "local",
+                "Mode": "",
+                "Options": [],
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "SizeRw": 4096,
+        "SizeRootFs": 450004096,
+        "Config": {
+            "Image": "docker.io/library/postgres:17"
+        }
+    },
+    {
+        "Id": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+        "Created": "2026-07-01T08:00:00.123456789+02:00",
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "StartedAt": "2026-07-01T08:00:01+02:00",
+            "FinishedAt": "2026-09-01T11:30:00.98+02:00"
+        },
+        "Image": "1111111111111111111111111111111111111111111111111111111111111111",
+        "ImageName": "docker.io/library/postgres:17",
+        "Name": "old-db",
+        "IsInfra": false,
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "old-pgdata",
+                "Source": "/x/old-pgdata",
+                "Destination": "/data",
+                "Driver": "local",
+                "Mode": "",
+                "Options": [],
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "SizeRw": 4096,
+        "SizeRootFs": 450004096,
+        "Config": {
+            "Image": "docker.io/library/postgres:17"
+        }
+    },
+    {
+        "Id": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+        "Created": "2026-07-01T08:00:00.123456789+02:00",
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "StartedAt": "2026-07-01T08:00:01+02:00",
+            "FinishedAt": "2026-09-01T11:30:00+02:00"
+        },
+        "Image": "1111111111111111111111111111111111111111111111111111111111111111",
+        "ImageName": "docker.io/library/postgres:17",
+        "Name": "pod-infra",
+        "IsInfra": true,
+        "Mounts": [],
+        "SizeRw": 4096,
+        "SizeRootFs": 450004096,
+        "Config": {
+            "Image": "docker.io/library/postgres:17"
+        }
+    }
+]

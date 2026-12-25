@@ -1,0 +1,107 @@
+[
+    {
+        "Id": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+        "Name": "/db",
+        "Created": "2026-07-01T08:00:00.5Z",
+        "Path": "x",
+        "Args": [],
+        "Image": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "StartedAt": "2026-07-01T08:00:01Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "ExitCode": 0
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "pgdata",
+                "Source": "/var/lib/docker/volumes/pgdata/_data",
+                "Destination": "/data",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Image": "postgres:17",
+            "Labels": {}
+        },
+        "HostConfig": {},
+        "NetworkSettings": {},
+        "SizeRw": 63,
+        "SizeRootFs": 450000063
+    },
+    {
+        "Id": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+        "Name": "/old-db",
+        "Created": "2026-07-01T08:00:00.5Z",
+        "Path": "x",
+        "Args": [],
+        "Image": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "StartedAt": "2026-07-01T08:00:01Z",
+            "FinishedAt": "2026-09-01T09:30:00.987654321Z",
+            "ExitCode": 0
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "old-pgdata",
+                "Source": "/var/lib/docker/volumes/old-pgdata/_data",
+                "Destination": "/data",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/tmp/x",
+                "Destination": "/x",
+                "Mode": "",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Image": "postgres:17",
+            "Labels": {}
+        },
+        "HostConfig": {},
+        "NetworkSettings": {},
+        "SizeRw": 1234567,
+        "SizeRootFs": 451234567
+    },
+    {
+        "Id": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+        "Name": "/never-started",
+        "Created": "2026-07-01T08:00:00.5Z",
+        "Path": "x",
+        "Args": [],
+        "Image": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "State": {
+            "Status": "created",
+            "Running": false,
+            "Paused": false,
+            "StartedAt": "2026-07-01T08:00:01Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "ExitCode": 0
+        },
+        "Mounts": [],
+        "Config": {
+            "Image": "postgres:17",
+            "Labels": {}
+        },
+        "HostConfig": {},
+        "NetworkSettings": {},
+        "SizeRw": 0,
+        "SizeRootFs": 450000000
+    }
+]

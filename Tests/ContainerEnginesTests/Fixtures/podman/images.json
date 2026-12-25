@@ -1,0 +1,71 @@
+[
+    {
+        "Id": "1111111111111111111111111111111111111111111111111111111111111111",
+        "ParentId": "",
+        "RepoTags": [
+            "docker.io/library/postgres:17"
+        ],
+        "RepoDigests": [
+            "docker.io/library/postgres@sha256:9191919191919191919191919191919191919191919191919191919191919191"
+        ],
+        "Size": 450000000,
+        "SharedSize": 0,
+        "VirtualSize": 450000000,
+        "Labels": null,
+        "Containers": 1,
+        "Names": [
+            "docker.io/library/postgres:17"
+        ],
+        "Created": 1700000000,
+        "CreatedAt": "2023-11-14T22:13:20Z"
+    },
+    {
+        "Id": "2222222222222222222222222222222222222222222222222222222222222222",
+        "ParentId": "",
+        "RepoTags": [
+            "localhost/app:dev"
+        ],
+        "RepoDigests": [
+            "localhost/app@sha256:9292929292929292929292929292929292929292929292929292929292929292"
+        ],
+        "Size": 900000000,
+        "SharedSize": 0,
+        "VirtualSize": 900000000,
+        "Labels": {},
+        "Containers": 0,
+        "Names": [
+            "localhost/app:dev"
+        ],
+        "Created": 1700000000,
+        "CreatedAt": "2023-11-14T22:13:20Z"
+    },
+    {
+        "Id": "3333333333333333333333333333333333333333333333333333333333333333",
+        "ParentId": "",
+        "RepoTags": null,
+        "RepoDigests": [],
+        "Size": 250000000,
+        "SharedSize": 0,
+        "VirtualSize": 250000000,
+        "Labels": null,
+        "Containers": 0,
+        "Dangling": true,
+        "Created": 1700000000,
+        "CreatedAt": "2023-11-14T22:13:20Z"
+    },
+    {
+        "Id": "5555555555555555555555555555555555555555555555555555555555555555",
+        "ParentId": "",
+        "RepoTags": [
+            "docker.io/library/shared:1"
+        ],
+        "RepoDigests": [],
+        "Size": 5,
+        "SharedSize": 0,
+        "Labels": null,
+        "Containers": 0,
+        "ReadOnly": true,
+        "Created": 1700000000,
+        "CreatedAt": "2023-11-14T22:13:20Z"
+    }
+]

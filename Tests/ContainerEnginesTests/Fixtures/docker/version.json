@@ -1,0 +1,35 @@
+{
+    "Client": {
+        "Version": "29.9.3",
+        "ApiVersion": "1.51",
+        "DefaultAPIVersion": "1.56",
+        "GitCommit": "5457199",
+        "GoVersion": "go1.26.10",
+        "Os": "darwin",
+        "Arch": "arm64",
+        "BuildTime": "Tue Nov  3 21:41:57 2026",
+        "Context": "default"
+    },
+    "Server": {
+        "Platform": {
+            "Name": "Docker Engine"
+        },
+        "Version": "28.5.1",
+        "ApiVersion": "1.51",
+        "MinAPIVersion": "1.24",
+        "Os": "linux",
+        "Arch": "arm64",
+        "Components": [
+            {
+                "Name": "Engine",
+                "Version": "28.5.1",
+                "Details": {
+                    "ApiVersion": "1.51",
+                    "Arch": "arm64",
+                    "MinAPIVersion": "1.24",
+                    "Os": "linux"
+                }
+            }
+        ]
+    }
+}

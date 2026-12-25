@@ -1,0 +1,38 @@
+[
+    {
+        "Name": "pgdata",
+        "Driver": "local",
+        "Mountpoint": "/x/pgdata",
+        "CreatedAt": "2026-07-01T08:00:00.1+02:00",
+        "Labels": {},
+        "Scope": "local",
+        "Options": {},
+        "MountCount": 0,
+        "NeedsCopyUp": true,
+        "LockNumber": 1
+    },
+    {
+        "Name": "old-pgdata",
+        "Driver": "local",
+        "Mountpoint": "/x/old-pgdata",
+        "CreatedAt": "2026-07-01T08:00:00.1+02:00",
+        "Labels": {},
+        "Scope": "local",
+        "Options": {},
+        "MountCount": 0,
+        "NeedsCopyUp": true,
+        "LockNumber": 1
+    },
+    {
+        "Name": "orphan",
+        "Driver": "local",
+        "Mountpoint": "/x/orphan",
+        "CreatedAt": "2026-07-01T08:00:00.1+02:00",
+        "Labels": {},
+        "Scope": "local",
+        "Options": {},
+        "MountCount": 0,
+        "NeedsCopyUp": true,
+        "LockNumber": 1
+    }
+]
