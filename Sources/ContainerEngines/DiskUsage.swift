@@ -18,8 +18,10 @@ enum DiskUsage {
         attributes(of: url)?[.modificationDate] as? Date
     }
 
-    static func length(of url: URL) -> Int64? {
-        (attributes(of: url)?[.size] as? NSNumber)?.int64Value
+    /// `nil` for anything but a regular file, symbolic links included.
+    static func regularFileLength(of url: URL) -> Int64? {
+        guard let attributes = attributes(of: url), attributes[.type] as? FileAttributeType == .typeRegular else { return nil }
+        return (attributes[.size] as? NSNumber)?.int64Value
     }
 
     private static func attributes(of url: URL) -> [FileAttributeKey: Any]? {
@@ -38,7 +40,7 @@ enum DiskUsage {
         return Int64(values.totalFileAllocatedSize ?? 0)
         #else
         // Only Apple's runtime is measured this way, and it runs on macOS alone.
-        return length(of: url)
+        return regularFileLength(of: url) ?? (attributes(of: url) == nil ? nil : 0)
         #endif
     }
 }

@@ -137,12 +137,13 @@ struct AppleContainerReader {
         // only those no other image does.
         let files = groups.mapValues { group in
             var found = Set<URL>()
-            var pending = group.flatMap { [$0.configuration.descriptor] + $0.variants }.map { Parsing.digest($0.digest) }
+            var pending = group.flatMap { [$0.configuration.descriptor] + $0.variants }
+                .compactMap { Parsing.fileName(ofDigest: $0.digest) }
             for digest in pending { found.insert(snapshots.appendingPathComponent(digest)) }
             while let digest = pending.popLast() {
                 let blob = blobs.appendingPathComponent(digest)
                 guard found.insert(blob).inserted, let manifest = Self.manifest(at: blob) else { continue }
-                pending += manifest.references.map { Parsing.digest($0.digest) }
+                pending += manifest.references.compactMap { Parsing.fileName(ofDigest: $0.digest) }
             }
             return found
         }
@@ -153,7 +154,8 @@ struct AppleContainerReader {
             return EngineImage(
                 id: digest, names: names,
                 size: files[digest, default: []].filter { uses[$0] == 1 }.compactMap(DiskUsage.size).reduce(0, +),
-                lastUsed: DiskUsage.modificationDate(of: blobs.appendingPathComponent(digest)),
+                lastUsed: Parsing.fileName(ofDigest: digest)
+                    .flatMap { DiskUsage.modificationDate(of: blobs.appendingPathComponent($0)) },
                 isInUse: usedDigests.contains(digest) || !usedNames.isDisjoint(with: names)
             )
         }
@@ -162,7 +164,13 @@ struct AppleContainerReader {
 
     private static func manifest(at url: URL) -> Manifest? {
         // Layers can be gigabytes; an index or manifest is a few kilobytes.
-        guard let length = DiskUsage.length(of: url), length < 1_000_000, let data = try? Data(contentsOf: url) else { return nil }
+        // Links aren't followed, and the read is capped whatever the size says.
+        let limit = 1_000_000
+        guard let length = DiskUsage.regularFileLength(of: url), length < limit,
+              let file = try? FileHandle(forReadingFrom: url)
+        else { return nil }
+        defer { try? file.close() }
+        guard let data = try? file.read(upToCount: limit) else { return nil }
         return try? JSONDecoder().decode(Manifest.self, from: data)
     }
 }

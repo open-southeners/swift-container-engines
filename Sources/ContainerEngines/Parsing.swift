@@ -30,4 +30,13 @@ enum Parsing {
     static func digest(_ id: String) -> String {
         id.hasPrefix("sha256:") ? String(id.dropFirst(7)) : id
     }
+
+    /// The name of the file that holds a digest's content, or `nil` when it isn't
+    /// a plain SHA-256. Manifests come from whoever built the image, so a digest
+    /// must never be able to name a path elsewhere.
+    static func fileName(ofDigest digest: String) -> String? {
+        let name = Self.digest(digest)
+        let isHash = name.utf8.count == 64 && name.utf8.allSatisfy { (0x30...0x39).contains($0) || (0x61...0x66).contains($0) }
+        return isHash ? name : nil
+    }
 }
